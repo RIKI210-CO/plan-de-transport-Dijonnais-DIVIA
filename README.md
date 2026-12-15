@@ -1,8 +1,21 @@
 # Plan accessible et interactif du réseau Divia (Dijon Métropole)
 
+## [➜ Ouvrir le plan](https://riki210-co.github.io/plan-de-transport-Dijonnais-DIVIA/)
+
+**Lien direct à partager : https://riki210-co.github.io/plan-de-transport-Dijonnais-DIVIA/**
+
+Cette page GitHub contient seulement les fichiers du site. Pour voir le plan, cliquez sur le lien ci-dessus. Il marche sur ordinateur et sur téléphone, sans compte.
+
+<img src="QR-plan-Divia-accessible.png" alt="QR code qui ouvre le plan Divia accessible : https://riki210-co.github.io/plan-de-transport-Dijonnais-DIVIA/" width="260">
+
+Scannez ce QR code avec l’appareil photo d’un téléphone pour ouvrir le plan.
+
+[Version texte (lecteur d’écran, plage braille, fort zoom)](https://riki210-co.github.io/plan-de-transport-Dijonnais-DIVIA/texte.html)
+
+---
+
 Plan du réseau de bus et de tram Divia, pensé pour être lisible par tout le monde, quel que soit le handicap.
 
-**Voir le plan :** `index.html` (version interactive) · `texte.html` (version texte pour lecteur d’écran, plage braille ou fort zoom).
 
 ## Ce que fait le plan
 
